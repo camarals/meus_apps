@@ -1,0 +1,5 @@
+{
+  "name": "Simulado CNH - DETRAN Brasil",
+  "description": "Um simulador completo de provas do DETRAN baseado no banco nacional de questões, com foco em acessibilidade, modo estudo e histórico de desempenho.",
+  "requestFramePermissions": []
+}
